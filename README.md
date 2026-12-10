@@ -117,13 +117,9 @@ If you use this code, please cite the paper above:
 @misc{sabbatino_spreading_2026,
   author = {Sabbatino, Michela and Pugliese, Andrea and Soresina, Cinzia},
   title  = {Spreading speed of an impulsive reaction--diffusion system modelling vector-borne epidemics in a seasonal environment},
-  year   = {2026},
+  year   = {2026}
 }
 ```
-
-## License
-
-This code is released under the MIT License (see `LICENSE`).
 
 ## Contact
 
