@@ -1,0 +1,219 @@
+-----------------------------------------------------------------------------------
+            <strong>Variable</strong>            <strong>Value</strong>
+    <strong>________________________</strong>    <strong>_____</strong>
+
+    {'beta1'               }     1.4 
+    {'gamma1'              }     1.2 
+    {'p1'                  }     0.2 
+    {'I0'                  }    0.03 
+    {'D1'                  }      10 
+    {'beta2'               }     1.8 
+    {'gamma2'              }     0.6 
+    {'mu1'                 }     0.3 
+    {'p2'                  }     0.3 
+    {'Y0'                  }    0.05 
+    {'D2'                  }     0.1 
+    {'T_max'               }       4 
+    {'maxIter'             }     100 
+    {'T_continuous'        }      15 
+    {'N_bar'               }      50 
+    {'L'                   }    1700 
+    {'Nx'                  }    2000 
+    {'threshold_I'         }    0.01 
+    {'threshold_Y'         }    0.01 
+    {'n_mod_T'             }      10 
+    {'n_mod_dynamics_fixed'}      10 
+    {'q'                   }     0.3 
+    {'S0'                  }    0.97 
+
+-----------------------------------------------------------------------------------
+--- Stability Analysis ---
+Trace F'(0, 0)=4.5375 
+Determinant F'(0, 0)=0.0000 
+Spectral radius rho(F'(0, 0))=4.5375 
+Analytical condition=22.8596 --> rho(F'(0,0))>1: invasion occurs.
+-----------------------------------------------------------------------------------
+Basic reproduction number R_0=1.8708
+Stable equilibrium for continuous model: I=0.3846, Y=0.5357
+Continuous_Model_Dynamics saved: Scenario_B_Paper\Continuous_Model_Dynamics_B.png
+
+-----------------------------------------------------------------------------------
+Basic reproduction number SIR model R_0=1.8708
+Stable equilibrium for continuous SIR model: S=0.4118, I=0.1471, R=0.4412, Y=0.3061
+Continuous_Model_Dynamics SIR saved: Scenario_B_Paper\Continuous_Model_Dynamics_SIR_B.png
+
+-----------------------------------------------------------------------------------
+The approximated fixed point is: I_F=0.0638, Y_F=0.1327
+Convergence reached in 5 iterations.
+Seasonal Fixed Point Iteration saved: Scenario_B_Paper\Seasonal_Fixed_Point_Iteration_B.png
+
+-----------------------------------------------------------------------------------
+The approximated fixed point (SIR) is: I_F=0.0347, Y_F=0.0898
+Convergence reached in 3 iterations (SIR).
+Seasonal Fixed Point Iteration saved SIR: Scenario_B_Paper\Seasonal_Fixed_Point_Iteration_SIR_B.png
+
+-----------------------------------------------------------------------------------
+
+Simulating Season 1
+
+Simulating Season 2
+
+Simulating Season 3
+
+Simulating Season 4
+
+Simulating Season 5
+
+Simulating Season 6
+
+Simulating Season 7
+
+Simulating Season 8
+
+Simulating Season 9
+
+Simulating Season 10
+
+Simulating Season 11
+
+Simulating Season 12
+
+Simulating Season 13
+
+Simulating Season 14
+
+Simulating Season 15
+
+Simulating Season 16
+
+Simulating Season 17
+
+Simulating Season 18
+
+Simulating Season 19
+
+Simulating Season 20
+
+Simulating Season 21
+
+Simulating Season 22
+
+Simulating Season 23
+
+Simulating Season 24
+
+Simulating Season 25
+
+Simulating Season 26
+
+Simulating Season 27
+
+Simulating Season 28
+
+Simulating Season 29
+
+Simulating Season 30
+
+Simulating Season 31
+
+Simulating Season 32
+
+Simulating Season 33
+
+Simulating Season 34
+
+Simulating Season 35
+
+Simulating Season 36
+
+Simulating Season 37
+
+Simulating Season 38
+
+Simulating Season 39
+
+Simulating Season 40
+
+Simulating Season 41
+
+Simulating Season 42
+
+Simulating Season 43
+
+Simulating Season 44
+
+Simulating Season 45
+
+Simulating Season 46
+
+Simulating Season 47
+
+Simulating Season 48
+
+Simulating Season 49
+
+Simulating Season 50
+Seasonal Spatial Evolution at time t=0 SIS saved: Scenario_B_Paper\Seasonal_Spatial_Evolution_T_comp_SIS_B.png
+Seasonal Spatial Evolution at time t=0 SIR saved: Scenario_B_Paper\Seasonal_Spatial_Evolution_T_comp_SIR_B.png
+file_Initial Conditions saved: Scenario_B_Paper\Initial_Conditions_B.png
+Seasonal Time-Spatial Evolution for Host Population saved: Scenario_B_Paper\Seasonal_Time_Spatial_Evolution_Host_B.png
+Seasonal Time-Spatial Evolution for Vector Population saved: Scenario_B_Paper\Seasonal_Time_Spatial_Evolution_Vector_B.png
+Seasonal Time-Spatial Evolution for Host Population SIR saved: Scenario_B_Paper\Seasonal_Time_Spatial_Evolution_Host_SIR_B.png
+Seasonal Time-Spatial Evolution for Vector Population SIR saved: Scenario_B_Paper\Seasonal_Time_Spatial_Evolution_Vector_SIR_B.png
+ 
+ Func-count     x          f(x)         Procedure
+    1        0.76455       6.1465        initial
+    2        1.23645      11.2083        golden
+    3         0.4729      3.46759        golden
+    4        0.29265      2.64578        golden
+    5       0.150231       3.1405        parabolic
+    6       0.291206      2.64364        parabolic
+    7       0.270825      2.62359        parabolic
+    8       0.224762      2.66213        golden
+    9        0.25959      2.62135        parabolic
+   10       0.261185      2.62126        parabolic
+   11       0.261471      2.62126        parabolic
+   12       0.261445      2.62126        parabolic
+   13       0.261445      2.62126        parabolic
+   14       0.261445      2.62126        parabolic
+   15       0.261445      2.62126        parabolic
+ 
+Optimization terminated:
+ the current x satisfies the termination criteria using OPTIONS.TolX of 1.000000e-08 
+
+ 
+ Func-count     x          f(x)         Procedure
+    1        0.76455       6.1465        initial
+    2        1.23645      11.2083        golden
+    3         0.4729      3.46759        golden
+    4        0.29265      2.64578        golden
+    5       0.150231       3.1405        parabolic
+    6       0.291206      2.64364        parabolic
+    7       0.270825      2.62359        parabolic
+    8       0.224762      2.66213        golden
+    9        0.25959      2.62135        parabolic
+   10       0.261185      2.62126        parabolic
+   11       0.261471      2.62126        parabolic
+   12       0.261445      2.62126        parabolic
+   13       0.261445      2.62126        parabolic
+   14       0.261445      2.62126        parabolic
+   15       0.261445      2.62126        parabolic
+ 
+Optimization terminated:
+ the current x satisfies the termination criteria using OPTIONS.TolX of 1.000000e-08 
+
+Speed Season saved: Scenario_B_Paper\Speed_Season_comp_B.png
+
+========================================================================================================================================
+                                                      WAVE SPEED COMPARISON SUMMARY                                                       
+==========================================================================================================================================
+Total Simulated Seasons (N_bar): 50
+------------------------------------------------------------------------------------------------------------------------------------------
+Metric / Model                 | Host (I) Imp    | Vector (Y) Imp  | Host (I) Aut    | Vector (Y) Aut | Host (I) SIR    | Vector (Y) SIR 
+------------------------------------------------------------------------------------------------------------------------------------------
+Analytical c*                  | 2.6213          | 2.6213          | 2.6213          | 2.6213         | 2.6213          | 2.6213         
+Numerical c* (Final Season)    | 2.5642          | 2.5654          | 3.7519          | 3.7535         | 2.5644          | 2.5639         
+------------------------------------------------------------------------------------------------------------------------------------------
+Absolute Error |c* - c_num|    | 5.7089e-02      | 5.5857e-02      | 1.1306e+00      | 1.1323e+00     | 5.6830e-02      | 5.7354e-02     
+Relative Error (%)             | 2.18          % | 2.13          % | 43.13         % | 43.20          | 2.17          % | 2.19           %
+------------------------------------------------------------------------------------------------------------------------------------------
