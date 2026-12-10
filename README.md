@@ -36,22 +36,20 @@ Finally, the simulations are extended to an SIR–SI model to illustrate the imp
 
 1. Open `Code_Model_All.m` in MATLAB.
 2. Choose the scenario by setting `Scenario_mod`:
-   - `Scenario_mod = 1` (scenario A): sigmoidal initial conditions, with the infection initially confined to the left part of the domain,
+   - `Scenario_mod = 1` (scenario A, in the main text): sigmoidal initial conditions, with the infection initially confined to the left part of the domain,
+  
+$$
+I_0(x)=\frac{\bar I_0}{1+\exp\left(\frac{x-L/6}{0.5}\right)}, \qquad
+Y_0(x)=\frac{\bar Y_0}{1+\exp\left(\frac{x-L/6}{0.5}\right)}, \qquad x \in [0, L].
+$$
+     
+   - `Scenario_mod = 2` (scenario B, in the Supplementary Material): Gaussian initial conditions centred in the middle of the domain,
 
-     $$
-     I_0(x)=\frac{\bar I_0}{1+\exp\left(\frac{x-L/6}{0.5}\right)}, \qquad
-     Y_0(x)=\frac{\bar Y_0}{1+\exp\left(\frac{x-L/6}{0.5}\right)}, \qquad x \in [0, L].
-     $$
+$$
+I_0(x)=\bar I_0 \exp\left(-\frac{(x-L/2)^2}{2\sigma^2}\right), \qquad
+Y_0(x)=\bar Y_0 \exp\left(-\frac{(x-L/2)^2}{2\sigma^2}\right), \qquad x \in [0, L],\ \sigma = 8 \ \text{km}.
+$$
 
-     These are the simulations shown in the main text.
-   - `Scenario_mod = 2` (scenario B): Gaussian initial conditions centred in the middle of the domain,
-
-     $$
-     I_0(x)=\bar I_0 \exp\left(-\frac{(x-L/2)^2}{2\sigma^2}\right), \qquad
-     Y_0(x)=\bar Y_0 \exp\left(-\frac{(x-L/2)^2}{2\sigma^2}\right), \qquad x \in [0, L],
-     $$
-
-     with $\sigma = 8$ km. These are the simulations shown in the Supplementary Material.
 3. Run the script.
 
 Here $L$ is the length of the domain, while $\bar I_0$ and $\bar Y_0$ are the maximum initial fractions of infected hosts and vectors, respectively.
